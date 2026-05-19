@@ -1,182 +1,219 @@
-# DevToolStore
-
-A modern, responsive e-commerce storefront built with **Angular 21**, focused on premium UI, performance, and scalable frontend architecture.
-
-🔗 Live Demo: https://your-live-url.vercel.app  
-🔗 Backend API (JSON Server): https://your-render-url.onrender.com  
-🔗 Portfolio: https://your-portfolio-url.com
-🔗 Email: agrawaldk1990@gmail.com
-🔗 Mobile: +91-9130057478
 
 ---
 
-## Demo Credentials
+# Backend Repository README.md  
+(Node.js + Express.js + MongoDB)
 
-admin@devstore.com/Pass@123
-user@devstore.com/Pass@123
+```md
+# Multi-Tenant SaaS Dashboard API (Backend)
 
-## 📌 Project Overview
+Enterprise-grade REST API backend for a Multi-Tenant SaaS Admin Dashboard built using Node.js, Express.js, MongoDB, and Mongoose.
 
-DevStore is a marketplace concept for selling developer-focused digital products such as:
-
-- Angular Admin Templates
-- UI Kits
-- Dashboard Components
-- Portfolio Templates
-- SaaS Landing Pages
-- Productivity Assets
-
-This project was built to demonstrate production-grade frontend engineering skills using Angular.
+This backend demonstrates scalable API architecture, modular folder structure, MongoDB integration, CRUD operations, middleware architecture, and enterprise-ready backend practices.
 
 ---
 
-## ✨ Features
+# 🚀 Repository Links
 
-### 🛍 Storefront
+🔗 Backend Repository  
+https://github.com/talktome3449/Multi-Tenant-Dashboard-Node.js
 
-- Product Listing
-- Search + Filtering
-- Product Detail Page
-- Trending / Featured / New Arrivals Sections
-- Responsive Product Cards
+🔗 Frontend Repository  
+https://github.com/talktome3449/Multi-Tenant-Dashboard
 
-### 🛒 Cart System
+🔗 Live Frontend Demo  
+https://multi-tenant-dashboard-ecru.vercel.app/
 
-- Add to Cart
-- Quantity Increase / Decrease
-- Remove Item
-- LocalStorage Persistence
-- Checkout Dialog
-
-### 🎨 UI / UX
-
-- Light / Dark / System Theme
-- Angular Material UI
-- Fully Responsive Design
-- Skeleton Loading States
-- Toast Notifications
-- Clean Micro-interactions
-
-### 🔐 Authentication
-
-- Mock Login System
-- Role Based Menus
-- Admin Dashboard UI
-- Route Guards
-
-### ⚡ Performance
-
-- Lazy Loaded Routes
-- Debounced Search
-- Optimized Images
-- Reusable Components
+🔗 Portfolio  
+https://deepakagrawalfolio.netlify.app
 
 ---
 
-## 🛠 Tech Stack
+# 📌 Project Overview
 
-### Frontend
+This backend powers a Multi-Tenant SaaS Dashboard system.
 
-- Angular 21
-- TypeScript
-- Signals
-- RxJS
-- SCSS
-- Angular Material
+The project follows modular Node.js architecture using:
 
-### Backend (Mock API)
+- Controllers
+- Services
+- Routes
+- Middlewares
+- MongoDB Models
 
-- JSON Server
-- Render Deployment
-
-### Hosting
-
-- Vercel
+The architecture is designed to simulate real enterprise backend standards.
 
 ---
 
-## 📁 Folder Structure
+# 🛠️ Tech Stack
+
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- dotenv
+- CORS
+- Nodemon
+
+---
+
+# ✨ Features Implemented
+
+## ✅ Tenant APIs
+
+- Create Tenant
+- Get All Tenants
+- Update Tenant
+- Delete Tenant
+- Auto-generated Tenant ID
+- MongoDB Integration
+
+---
+
+## ✅ User APIs
+
+- Create User
+- Get Users
+- Update User
+- Delete User
+- User Table Support APIs
+
+---
+
+## ✅ MongoDB Features
+
+- Mongoose Schema Models
+- Dynamic Document Creation
+- Collection Management
+- RESTful CRUD Operations
+
+---
+
+# 📂 Backend Folder Structure
+
+```bash
 src/
- ├── core/
- │   ├── services/
- │   ├── guards/
- │   └── models/
- ├── layouts/
- ├── shared/
- ├── features/
- │   ├── home/
- │   ├── products/
- │   ├── cart/
- │   ├── auth/
- │   └── admin/
- └── styles/
+│
+├── config/
+│   ├── db.js
+│   ├── env.js
+│
+├── middlewares/
+│   ├── auth.middleware.js
+│   ├── error.middleware.js
+│   ├── logger.middleware.js
+│
+├── modules/
+│   ├── auth/
+│   ├── dashboard/
+│   ├── tenants/
+│   ├── users/
+│
+├── utils/
+│
+├── app.js
+└── server.js
 
-# Authentication
-
-Demo auth uses mocked encoded credentials. Real systems use JWT + bcrypt.
-
-
-## Development server [Run on Local Machine]
-
-To start a local development server, run:
-
-```bash
-ng serve
 ```
+---
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+# 🌐 REST APIs
 
-## Code scaffolding
+## Tenant APIs
+- GET     /api/tenants
+- POST    /api/tenants
+- PUT     /api/tenants/:id
+- DELETE  /api/tenants/:id
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+## User APIs
+- GET     /api/users
+- POST    /api/users
+- PUT     /api/users/:id
+- DELETE  /api/users/:id
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+# 🧠 Special Features
+## Auto-generated Tenant IDs
+Example
+- TEN-1001
+- TEN-1002
+- TEN-1003
+---
+## MongoDB Document Structure
+{
+  "tenantId": "TEN-1001",
+  "companyName": "Nova Retail Solutions",
+  "industry": "Retail",
+  "plan": "Enterprise",
+  "users": 245,
+  "activeUsers": 221,
+  "monthlyRevenue": 12500,
+  "status": "Active"
+}
+---
 
-## Building
+# 🚧 Future Enhancements
+- JWT Authentication
+- Refresh Token System
+- Role-based Authorization
+- Route Protection
+- Password Hashing (bcrypt)
+- Audit Logs
+- Activity Tracking
+- Socket.IO Notifications
+- Rate Limiting
+- File Uploads
+- CSV Export APIs
+- Pagination APIs
+- Filtering & Sorting APIs
+- Docker Deployment
+- Unit Testing
+- Swagger API Documentation
 
-To build the project run:
+---
 
-```bash
-ng build
-```
+# ⚙️ Environment Variables
+## Create .env
+PORT=5000
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+MONGO_URI=YOUR_MONGODB_CONNECTION
 
-## Running unit tests
+JWT_SECRET=your_secret_key
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+---
 
-```bash
-ng test
-```
+# ⚙️ Clone, Install, & Run
+- git clone https://github.com/talktome3449/Multi-Tenant-Dashboard-Node.js.git
+- cd Multi-Tenant-Dashboard-Node
+- npm install
+- npm run dev
+- http://localhost:5000
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
+---
 
-```bash
-ng e2e
-```
+# 📬 Contact
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Portfolio
+https://deepakagrawalfolio.netlify.app
 
-## Additional Resources
+## GitHub
+https://github.com/talktome3449
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## LinkedIn
+https://www.linkedin.com/in/agrawaldk1990
 
-## Run Locally
+## WhatsApp & Phone
++91-9130057478
 
-npm install
-ng serve
+---
 
-json-server --watch db.json --port 3000
+# 📜 License
+
+This project is developed for portfolio and learning purposes (Frontend-focused Angular Developer with backend integration experience using Node.js, Express.js, and MongoDB).
 
 ## ⭐ If you liked this project, feel free to star the repo.

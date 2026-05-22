@@ -16,10 +16,10 @@ This backend demonstrates scalable API architecture, modular folder structure, M
 # 🚀 Repository Links
 
 🔗 Backend Repository  
-https://github.com/talktome3449/Multi-Tenant-Dashboard-Node.js
+https://github.com/deepak-agrawal-dev/Multi-Tenant-Dashboard-Node.js
 
 🔗 Frontend Repository  
-https://github.com/talktome3449/Multi-Tenant-Dashboard
+https://github.com/deepak-agrawal-dev/Multi-Tenant-Dashboard
 
 🔗 Live Frontend Demo  
 https://multi-tenant-dashboard-ecru.vercel.app/
@@ -186,7 +186,7 @@ JWT_SECRET=your_secret_key
 ---
 
 # ⚙️ Clone, Install, & Run
-- git clone https://github.com/talktome3449/Multi-Tenant-Dashboard-Node.js.git
+- git clone https://github.com/deepak-agrawal-dev/Multi-Tenant-Dashboard-Node.js.git
 - cd Multi-Tenant-Dashboard-Node
 - npm install
 - npm run dev
@@ -202,10 +202,10 @@ JWT_SECRET=your_secret_key
 https://deepakagrawalfolio.netlify.app
 
 ## GitHub
-https://github.com/talktome3449
+https://github.com/deepak-agrawal-dev
 
 ## LinkedIn
-https://www.linkedin.com/in/agrawaldk1990
+https://www.linkedin.com/in/deepakagrawal-ng
 
 ## WhatsApp & Phone
 +91-9130057478
